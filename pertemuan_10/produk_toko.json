@@ -1,0 +1,30 @@
+[
+    {
+        "kode_produk": "PRD-001",
+        "nama_produk": "Laptop Pro 14",
+        "kategori": "Elektronik",
+        "harga": 14500000,
+        "stok": 12
+    },
+    {
+        "kode_produk": "PRD-002",
+        "nama_produk": "Mouse Wireless",
+        "kategori": "Aksesoris",
+        "harga": 225000,
+        "stok": 45
+    },
+    {
+        "kode_produk": "PRD-003",
+        "nama_produk": "Keyboard Mekanik",
+        "kategori": "Aksesoris",
+        "harga": 750000,
+        "stok": 20
+    },
+    {
+        "kode_produk": "PRD-004",
+        "nama_produk": "Monitor 27 Inch",
+        "kategori": "Elektronik",
+        "harga": 3850000,
+        "stok": 8
+    }
+]

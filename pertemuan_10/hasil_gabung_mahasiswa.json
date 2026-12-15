@@ -1,0 +1,132 @@
+{
+    "metadata": {
+        "dibuat_pada": "2026-12-15 09:18:33",
+        "sumber_mahasiswa": "mahasiswa.csv",
+        "sumber_nilai": "nilai_mahasiswa.csv",
+        "total_mahasiswa_valid": 4,
+        "total_nilai_valid": 6,
+        "total_baris_ditolak": 3
+    },
+    "mahasiswa": [
+        {
+            "nim": "20241320001",
+            "nama": "Ahmad Fauzi",
+            "prodi": "Teknik Informatika",
+            "angkatan": 2024,
+            "ringkasan_akademik": {
+                "jumlah_mk": 2,
+                "total_sks": 6,
+                "rata_rata_nilai": 80.0,
+                "ipk": 3.5
+            },
+            "daftar_nilai": [
+                {
+                    "kode_mk": "IF101",
+                    "mata_kuliah": "Pemrograman Python",
+                    "sks": 3,
+                    "nilai_angka": 78.0,
+                    "nilai_huruf": "B+",
+                    "bobot": 3.3
+                },
+                {
+                    "kode_mk": "IF102",
+                    "mata_kuliah": "Basis Data",
+                    "sks": 3,
+                    "nilai_angka": 82.0,
+                    "nilai_huruf": "A-",
+                    "bobot": 3.7
+                }
+            ]
+        },
+        {
+            "nim": "20241320015",
+            "nama": "Citra Lestari",
+            "prodi": "Sistem Informasi",
+            "angkatan": 2024,
+            "ringkasan_akademik": {
+                "jumlah_mk": 1,
+                "total_sks": 3,
+                "rata_rata_nilai": 74.0,
+                "ipk": 3.0
+            },
+            "daftar_nilai": [
+                {
+                    "kode_mk": "IF101",
+                    "mata_kuliah": "Pemrograman Python",
+                    "sks": 3,
+                    "nilai_angka": 74.0,
+                    "nilai_huruf": "B",
+                    "bobot": 3.0
+                }
+            ]
+        },
+        {
+            "nim": "20241320046",
+            "nama": "Sobur",
+            "prodi": "Sistem Informasi",
+            "angkatan": 2024,
+            "ringkasan_akademik": {
+                "jumlah_mk": 3,
+                "total_sks": 10,
+                "rata_rata_nilai": 87.33,
+                "ipk": 3.88
+            },
+            "daftar_nilai": [
+                {
+                    "kode_mk": "IF101",
+                    "mata_kuliah": "Pemrograman Python",
+                    "sks": 3,
+                    "nilai_angka": 92.0,
+                    "nilai_huruf": "A",
+                    "bobot": 4.0
+                },
+                {
+                    "kode_mk": "IF102",
+                    "mata_kuliah": "Basis Data",
+                    "sks": 3,
+                    "nilai_angka": 86.0,
+                    "nilai_huruf": "A",
+                    "bobot": 4.0
+                },
+                {
+                    "kode_mk": "IF103",
+                    "mata_kuliah": "Struktur Data",
+                    "sks": 4,
+                    "nilai_angka": 84.0,
+                    "nilai_huruf": "A-",
+                    "bobot": 3.7
+                }
+            ]
+        },
+        {
+            "nim": "20241320099",
+            "nama": "Dewi Sartika",
+            "prodi": "Teknik Informatika",
+            "angkatan": 2024,
+            "ringkasan_akademik": {
+                "jumlah_mk": 0,
+                "total_sks": 0,
+                "rata_rata_nilai": 0.0,
+                "ipk": 0.0
+            },
+            "daftar_nilai": []
+        }
+    ],
+    "baris_ditolak": [
+        {
+            "sumber": "mahasiswa.csv",
+            "baris": 6,
+            "alasan": "Format NIM tidak valid: 'ABC123'"
+        },
+        {
+            "sumber": "nilai_mahasiswa.csv",
+            "baris": 8,
+            "alasan": "Data numerik tidak valid: Nilai_Angka harus antara 0 dan 100"
+        },
+        {
+            "sumber": "nilai_mahasiswa.csv",
+            "baris": 9,
+            "alasan": "NIM '20249999999' tidak ditemukan pada master mahasiswa"
+        }
+    ]
+}

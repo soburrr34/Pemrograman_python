@@ -1,0 +1,187 @@
+ID_Transaksi,Tanggal,Produk,Kategori,Jumlah,Harga_Satuan
+TRX-0001,2026-05-21,Laptop Pro 14,Elektronik,5.0,14500000.0
+TRX-0002,2026-03-20,Mouse Wireless,Aksesoris,7.0,250000.0
+TRX-0003,2026-05-07,Laptop Pro 14,Elektronik,2.0,14500000.0
+TRX-0004,2026-04-06,Laptop Pro 14,Elektronik,7.0,14500000.0
+TRX-0005,2026-05-18,Kursi Ergonomis,Furnitur,6.0,3200000.0
+TRX-0006,2026-04-03,Lisensi Office Suite,Software,,1500000.0
+TRX-0007,2026-03-23,Lisensi Office Suite,Software,4.0,1500000.0
+TRX-0008,2026-02-03,Keyboard Mekanik,Aksesoris,7.0,750000.0
+TRX-0009,2026-04-27,Lisensi Office Suite,Software,3.0,1500000.0
+TRX-0010,2026-04-09,Lisensi Office Suite,Software,4.0,1500000.0
+TRX-0011,2026-02-11,Mouse Wireless,Aksesoris,1.0,250000.0
+TRX-0012,2026-06-10,Meja Kerja Minimalis,Furnitur,1.0,2400000.0
+TRX-0013,2026-05-30,Lisensi Office Suite,Software,2.0,1500000.0
+TRX-0014,2026-01-30,Kursi Ergonomis,Furnitur,6.0,3200000.0
+TRX-0015,2026-03-06,Kursi Ergonomis,Furnitur,1.0,3200000.0
+TRX-0016,2026-03-22,Antivirus Pro 1 Tahun,Software,7.0,450000.0
+TRX-0017,2026-05-21,Kursi Ergonomis,Furnitur,6.0,3200000.0
+TRX-0018,2026-03-07,Monitor 27 Inch,Elektronik,4.0,3800000.0
+TRX-0019,2026-01-08,Mouse Wireless,Aksesoris,4.0,
+TRX-0020,2026-05-15,Monitor 27 Inch,Elektronik,5.0,3800000.0
+TRX-0021,2026-05-15,Antivirus Pro 1 Tahun,Software,3.0,450000.0
+TRX-0022,2026-03-16,Antivirus Pro 1 Tahun,Software,3.0,450000.0
+TRX-0023,2026-03-09,Antivirus Pro 1 Tahun,Software,1.0,450000.0
+TRX-0024,2026-05-25,Mouse Wireless,Aksesoris,2.0,250000.0
+TRX-0025,2026-01-24,Mouse Wireless,Aksesoris,5.0,250000.0
+TRX-0026,2026-03-01,Mouse Wireless,Aksesoris,2.0,250000.0
+TRX-0027,2026-05-02,Meja Kerja Minimalis,Furnitur,7.0,2400000.0
+TRX-0028,2026-01-30,Mouse Wireless,Aksesoris,6.0,250000.0
+TRX-0029,2026-05-07,Kursi Ergonomis,Furnitur,1.0,3200000.0
+TRX-0030,2026-05-19,Keyboard Mekanik,Aksesoris,6.0,750000.0
+TRX-0031,2026-05-26,Mouse Wireless,Aksesoris,6.0,250000.0
+TRX-0032,2026-06-12,Mouse Wireless,Aksesoris,3.0,250000.0
+TRX-0033,2026-05-04,Monitor 27 Inch,Elektronik,5.0,3800000.0
+TRX-0034,2026-05-31,Monitor 27 Inch,,2.0,3800000.0
+TRX-0035,2026-01-02,Lisensi Office Suite,Software,6.0,1500000.0
+TRX-0036,2026-05-22,Lisensi Office Suite,Software,5.0,1500000.0
+TRX-0037,2026-05-08,Mouse Wireless,Aksesoris,2.0,250000.0
+TRX-0038,2026-04-11,Lisensi Office Suite,Software,4.0,1500000.0
+TRX-0039,2026-04-13,Meja Kerja Minimalis,Furnitur,1.0,2400000.0
+TRX-0040,2026-02-14,Monitor 27 Inch,Elektronik,1.0,3800000.0
+TRX-0041,2026-05-01,Mouse Wireless,Aksesoris,5.0,250000.0
+TRX-0042,2026-06-04,Mouse Wireless,Aksesoris,4.0,250000.0
+TRX-0043,2026-05-19,Laptop Pro 14,Elektronik,5.0,14500000.0
+TRX-0044,2026-04-13,Kursi Ergonomis,Furnitur,4.0,3200000.0
+TRX-0045,2026-04-12,Laptop Pro 14,Elektronik,6.0,14500000.0
+TRX-0046,2026-04-20,Keyboard Mekanik,Aksesoris,1.0,750000.0
+TRX-0047,2026-03-21,Keyboard Mekanik,Aksesoris,7.0,750000.0
+TRX-0048,2026-02-20,Monitor 27 Inch,Elektronik,3.0,3800000.0
+TRX-0049,2026-06-04,Antivirus Pro 1 Tahun,Software,1.0,450000.0
+TRX-0050,2026-05-29,Monitor 27 Inch,Elektronik,1.0,3800000.0
+TRX-0051,,Lisensi Office Suite,Software,7.0,1500000.0
+TRX-0052,2026-03-20,Keyboard Mekanik,Aksesoris,5.0,750000.0
+TRX-0053,2026-04-11,Monitor 27 Inch,Elektronik,4.0,3800000.0
+TRX-0054,2026-06-30,Lisensi Office Suite,Software,5.0,1500000.0
+TRX-0055,2026-03-15,Mouse Wireless,Aksesoris,3.0,250000.0
+TRX-0056,2026-02-28,Lisensi Office Suite,Software,2.0,1500000.0
+TRX-0057,2026-01-05,Keyboard Mekanik,Aksesoris,1.0,750000.0
+TRX-0058,2026-05-20,Laptop Pro 14,Elektronik,6.0,14500000.0
+TRX-0059,2026-03-25,Kursi Ergonomis,Furnitur,6.0,3200000.0
+TRX-0060,2026-06-13,Monitor 27 Inch,Elektronik,4.0,3800000.0
+TRX-0061,2026-01-28,Antivirus Pro 1 Tahun,Software,4.0,450000.0
+TRX-0062,2026-03-31,Kursi Ergonomis,Furnitur,4.0,3200000.0
+TRX-0063,2026-03-10,Monitor 27 Inch,Elektronik,2.0,3800000.0
+TRX-0064,2026-05-04,Keyboard Mekanik,Aksesoris,5.0,750000.0
+TRX-0065,2026-03-07,Meja Kerja Minimalis,Furnitur,7.0,2400000.0
+TRX-0066,2026-03-04,Laptop Pro 14,Elektronik,1.0,14500000.0
+TRX-0067,2026-06-24,Keyboard Mekanik,Aksesoris,3.0,750000.0
+TRX-0068,2026-03-31,Antivirus Pro 1 Tahun,Software,5.0,450000.0
+TRX-0069,2026-02-18,Mouse Wireless,Aksesoris,6.0,250000.0
+TRX-0070,2026-02-17,Antivirus Pro 1 Tahun,Software,6.0,450000.0
+TRX-0071,2026-05-10,Keyboard Mekanik,Aksesoris,6.0,750000.0
+TRX-0072,2026-05-14,Mouse Wireless,Aksesoris,2.0,250000.0
+TRX-0073,2026-01-18,Laptop Pro 14,Elektronik,4.0,14500000.0
+TRX-0074,2026-01-24,Antivirus Pro 1 Tahun,Software,4.0,450000.0
+TRX-0075,2026-02-06,Kursi Ergonomis,Furnitur,6.0,3200000.0
+TRX-0076,2026-05-27,Keyboard Mekanik,Aksesoris,5.0,750000.0
+TRX-0077,2026-02-01,Meja Kerja Minimalis,Furnitur,4.0,2400000.0
+TRX-0078,2026-01-04,Lisensi Office Suite,Software,6.0,1500000.0
+TRX-0079,2026-05-11,Mouse Wireless,Aksesoris,5.0,250000.0
+TRX-0080,2026-02-25,Mouse Wireless,Aksesoris,5.0,250000.0
+TRX-0081,2026-04-16,Monitor 27 Inch,Elektronik,1.0,3800000.0
+TRX-0082,2026-04-24,Kursi Ergonomis,Furnitur,1.0,3200000.0
+TRX-0083,2026-03-17,Lisensi Office Suite,Software,6.0,1500000.0
+TRX-0084,2026-02-02,Laptop Pro 14,Elektronik,4.0,14500000.0
+TRX-0085,2026-03-01,Monitor 27 Inch,Elektronik,5.0,3800000.0
+TRX-0086,2026-05-03,Monitor 27 Inch,Elektronik,1.0,3800000.0
+TRX-0087,2026-04-17,Monitor 27 Inch,Elektronik,6.0,3800000.0
+TRX-0088,2026-02-24,Monitor 27 Inch,Elektronik,7.0,3800000.0
+TRX-0089,2026-04-16,Antivirus Pro 1 Tahun,Software,4.0,450000.0
+TRX-0090,2026-04-21,Keyboard Mekanik,Aksesoris,5.0,750000.0
+TRX-0091,2026-01-05,Keyboard Mekanik,Aksesoris,2.0,750000.0
+TRX-0092,2026-03-17,Antivirus Pro 1 Tahun,Software,4.0,450000.0
+TRX-0093,2026-05-22,Mouse Wireless,Aksesoris,1.0,250000.0
+TRX-0094,2026-02-19,Laptop Pro 14,Elektronik,4.0,14500000.0
+TRX-0095,2026-03-30,Kursi Ergonomis,Furnitur,4.0,3200000.0
+TRX-0096,2026-01-30,Antivirus Pro 1 Tahun,Software,5.0,450000.0
+TRX-0097,2026-03-27,Meja Kerja Minimalis,Furnitur,6.0,2400000.0
+TRX-0098,2026-06-22,Keyboard Mekanik,Aksesoris,3.0,750000.0
+TRX-0099,2026-04-05,Meja Kerja Minimalis,Furnitur,6.0,2400000.0
+TRX-0100,2026-02-21,Mouse Wireless,Aksesoris,1.0,250000.0
+TRX-0101,2026-05-30,Keyboard Mekanik,Aksesoris,1.0,750000.0
+TRX-0102,2026-04-09,Antivirus Pro 1 Tahun,Software,1.0,450000.0
+TRX-0103,2026-04-11,Keyboard Mekanik,Aksesoris,3.0,750000.0
+TRX-0104,2026-05-01,Laptop Pro 14,Elektronik,5.0,14500000.0
+TRX-0105,2026-02-20,Laptop Pro 14,Elektronik,2.0,14500000.0
+TRX-0106,2026-05-13,Kursi Ergonomis,Furnitur,6.0,3200000.0
+TRX-0107,2026-05-20,Antivirus Pro 1 Tahun,Software,3.0,450000.0
+TRX-0108,2026-04-22,Laptop Pro 14,Elektronik,7.0,14500000.0
+TRX-0109,2026-02-11,Antivirus Pro 1 Tahun,Software,2.0,450000.0
+TRX-0110,2026-01-26,Laptop Pro 14,Elektronik,4.0,14500000.0
+TRX-0111,2026-03-09,Meja Kerja Minimalis,Furnitur,3.0,2400000.0
+TRX-0112,2026-03-25,Lisensi Office Suite,Software,6.0,1500000.0
+TRX-0113,2026-02-27,Antivirus Pro 1 Tahun,Software,2.0,450000.0
+TRX-0114,2026-04-25,Antivirus Pro 1 Tahun,Software,3.0,450000.0
+TRX-0115,2026-04-04,Meja Kerja Minimalis,Furnitur,7.0,2400000.0
+TRX-0116,2026-06-29,Keyboard Mekanik,Aksesoris,7.0,750000.0
+TRX-0117,2026-01-30,Monitor 27 Inch,Elektronik,4.0,3800000.0
+TRX-0118,2026-02-24,Laptop Pro 14,Elektronik,4.0,14500000.0
+TRX-0119,2026-06-29,Antivirus Pro 1 Tahun,Software,2.0,450000.0
+TRX-0120,2026-01-17,Antivirus Pro 1 Tahun,Software,6.0,450000.0
+TRX-0121,2026-06-11,Lisensi Office Suite,Software,2.0,1500000.0
+TRX-0122,2026-01-21,Antivirus Pro 1 Tahun,Software,4.0,450000.0
+TRX-0123,2026-02-27,Mouse Wireless,Aksesoris,1.0,250000.0
+TRX-0124,2026-03-02,Lisensi Office Suite,Software,5.0,1500000.0
+TRX-0125,2026-03-09,Mouse Wireless,Aksesoris,7.0,250000.0
+TRX-0126,2026-05-14,Laptop Pro 14,Elektronik,6.0,14500000.0
+TRX-0127,2026-02-17,Mouse Wireless,Aksesoris,1.0,250000.0
+TRX-0128,2026-06-21,Antivirus Pro 1 Tahun,Software,2.0,450000.0
+TRX-0129,2026-01-23,Laptop Pro 14,Elektronik,1.0,14500000.0
+TRX-0130,2026-06-11,Lisensi Office Suite,Software,2.0,1500000.0
+TRX-0131,2026-02-02,Kursi Ergonomis,Furnitur,3.0,3200000.0
+TRX-0132,2026-05-11,Meja Kerja Minimalis,Furnitur,7.0,2400000.0
+TRX-0133,2026-02-05,Laptop Pro 14,Elektronik,2.0,14500000.0
+TRX-0134,2026-06-30,Keyboard Mekanik,Aksesoris,6.0,750000.0
+TRX-0135,2026-06-25,Keyboard Mekanik,Aksesoris,4.0,750000.0
+TRX-0136,2026-03-20,Meja Kerja Minimalis,Furnitur,2.0,2400000.0
+TRX-0137,2026-01-03,Antivirus Pro 1 Tahun,Software,2.0,450000.0
+TRX-0138,2026-02-20,Monitor 27 Inch,Elektronik,1.0,3800000.0
+TRX-0139,2026-05-03,Laptop Pro 14,Elektronik,7.0,14500000.0
+TRX-0140,2026-02-23,Laptop Pro 14,Elektronik,4.0,14500000.0
+TRX-0141,2026-05-06,Antivirus Pro 1 Tahun,Software,6.0,450000.0
+TRX-0142,2026-03-17,Meja Kerja Minimalis,Furnitur,2.0,2400000.0
+TRX-0143,2026-05-26,Lisensi Office Suite,Software,1.0,1500000.0
+TRX-0144,2026-01-16,Kursi Ergonomis,Furnitur,6.0,3200000.0
+TRX-0145,2026-01-24,Lisensi Office Suite,Software,4.0,1500000.0
+TRX-0146,2026-04-13,Laptop Pro 14,Elektronik,7.0,14500000.0
+TRX-0147,2026-03-13,Laptop Pro 14,Elektronik,7.0,14500000.0
+TRX-0148,2026-01-24,Keyboard Mekanik,Aksesoris,4.0,750000.0
+TRX-0149,2026-04-30,Meja Kerja Minimalis,Furnitur,3.0,2400000.0
+TRX-0150,2026-04-05,Antivirus Pro 1 Tahun,Software,3.0,450000.0
+TRX-0151,2026-06-17,Antivirus Pro 1 Tahun,Software,4.0,450000.0
+TRX-0152,2026-04-19,Laptop Pro 14,Elektronik,4.0,14500000.0
+TRX-0153,2026-04-25,Monitor 27 Inch,Elektronik,6.0,3800000.0
+TRX-0154,2026-05-11,Laptop Pro 14,Elektronik,1.0,14500000.0
+TRX-0155,2026-03-17,Kursi Ergonomis,Furnitur,1.0,3200000.0
+TRX-0156,2026-01-31,Antivirus Pro 1 Tahun,Software,5.0,450000.0
+TRX-0157,2026-06-18,Monitor 27 Inch,Elektronik,6.0,3800000.0
+TRX-0158,2026-03-20,Lisensi Office Suite,Software,4.0,1500000.0
+TRX-0159,2026-05-23,Kursi Ergonomis,Furnitur,6.0,3200000.0
+TRX-0160,2026-05-01,Laptop Pro 14,Elektronik,1.0,14500000.0
+TRX-0161,2026-05-31,Keyboard Mekanik,Aksesoris,2.0,750000.0
+TRX-0162,2026-03-25,Lisensi Office Suite,Software,2.0,1500000.0
+TRX-0163,2026-04-07,Keyboard Mekanik,Aksesoris,6.0,750000.0
+TRX-0164,2026-06-18,Meja Kerja Minimalis,Furnitur,7.0,2400000.0
+TRX-0165,2026-04-20,Lisensi Office Suite,Software,3.0,1500000.0
+TRX-0166,2026-01-22,Mouse Wireless,Aksesoris,3.0,250000.0
+TRX-0167,2026-03-19,Antivirus Pro 1 Tahun,Software,1.0,450000.0
+TRX-0168,2026-06-24,Kursi Ergonomis,Furnitur,7.0,3200000.0
+TRX-0169,2026-03-24,Keyboard Mekanik,Aksesoris,4.0,750000.0
+TRX-0170,2026-02-18,Monitor 27 Inch,Elektronik,2.0,3800000.0
+TRX-0171,2026-05-16,Antivirus Pro 1 Tahun,Software,6.0,450000.0
+TRX-0172,2026-06-23,Lisensi Office Suite,Software,1.0,1500000.0
+TRX-0173,2026-01-13,Antivirus Pro 1 Tahun,Software,4.0,450000.0
+TRX-0174,2026-03-06,Meja Kerja Minimalis,Furnitur,2.0,2400000.0
+TRX-0175,2026-05-30,Monitor 27 Inch,Elektronik,3.0,3800000.0
+TRX-0176,2026-06-17,Keyboard Mekanik,Aksesoris,2.0,750000.0
+TRX-0177,2026-06-16,Antivirus Pro 1 Tahun,Software,5.0,450000.0
+TRX-0178,2026-01-29,Monitor 27 Inch,Elektronik,2.0,3800000.0
+TRX-0179,2026-01-28,Meja Kerja Minimalis,Furnitur,4.0,2400000.0
+TRX-0180,2026-04-08,Laptop Pro 14,Elektronik,1.0,14500000.0
+TRX-0001,2026-05-21,Laptop Pro 14,Elektronik,5.0,14500000.0
+TRX-0002,2026-03-20,Mouse Wireless,Aksesoris,7.0,250000.0
+TRX-0003,2026-05-07,Laptop Pro 14,Elektronik,2.0,14500000.0
+TRX-0011,2026-02-11,Mouse Wireless,Aksesoris,1.0,250000.0
+TRX-0021,2026-05-15,Antivirus Pro 1 Tahun,Software,3.0,450000.0
+TRX-0031,2026-05-26,Mouse Wireless,Aksesoris,6.0,250000.0

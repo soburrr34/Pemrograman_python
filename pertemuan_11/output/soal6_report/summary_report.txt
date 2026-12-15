@@ -1,0 +1,43 @@
+========================================================================
+LAPORAN ANALISIS DATA OTOMATIS (SUMMARY REPORT)
+========================================================================
+Sumber Dataset : C:\Users\sobur\Downloads\pemograman_python\pertemuan_11\dataset_performa_karyawan.csv
+Direktori Output: C:\Users\sobur\Downloads\pemograman_python\pertemuan_11\output\soal6_report
+
+1. AUDIT PEMBERSIHAN DATA
+   - Baris awal           : 63
+   - Missing value awal   : 3
+   - Duplikat dihapus     : 3
+   - Baris bersih akhir   : 60
+   - Missing value akhir  : 0
+
+2. STATISTIK DESKRIPTIF
+       Pengalaman_Tahun  Jam_Pelatihan  Skor_Kinerja  Gaji_Juta
+count             60.00          60.00         60.00      60.00
+mean               5.41          34.77         80.93      20.15
+std                3.02          16.12          8.05       4.78
+min                1.10          10.00         59.60      11.13
+25%                2.68          18.00         76.65      16.46
+50%                4.65          35.00         80.50      19.73
+75%                8.55          47.00         86.68      23.89
+max               10.90          64.00         96.80      28.97
+
+3. MATRIKS KORELASI
+                  Pengalaman_Tahun  Jam_Pelatihan  Skor_Kinerja  Gaji_Juta
+Pengalaman_Tahun             1.000          0.057         0.684      0.934
+Jam_Pelatihan                0.057          1.000         0.526      0.169
+Skor_Kinerja                 0.684          0.526         1.000      0.722
+Gaji_Juta                    0.934          0.169         0.722      1.000
+
+4. AGREGASI GROUPING (Departemen)
+ Departemen  Jumlah  Rata_Metrik_Utama  Total_Metrik_Utama
+  Data & AI      14          22.885000              320.39
+Engineering      16          21.474375              343.59
+    Product      15          19.680000              295.20
+  Marketing      15          16.670000              250.05
+
+5. FILE VISUAL YANG DIHASILKAN
+   - Heatmap Korelasi : heatmap_korelasi.png
+   - Pairplot Variabel: pairplot_variabel.png
+   - Bar Plot Agregasi: barplot_agregasi.png
+========================================================================

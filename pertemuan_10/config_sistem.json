@@ -1,0 +1,19 @@
+{
+    "aplikasi": {
+        "nama": "Sistem Informasi Akademik",
+        "versi": "2.1.0",
+        "environment": "production",
+        "debug": false
+    },
+    "database": {
+        "host": "localhost",
+        "port": 5432,
+        "nama_db": "siakad_prod"
+    },
+    "server": {
+        "host": "0.0.0.0",
+        "port": 8080,
+        "max_connections": 150
+    },
+    "last_updated": "2026-12-15 09:17:36"
+}
